@@ -1,0 +1,28 @@
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.exe
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.deps.json
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.runtimeconfig.json
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.dll
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.pdb
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.GeneratedMSBuildEditorConfig.editorconfig
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.AssemblyInfoInputs.cache
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.AssemblyInfo.cs
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.csproj.CoreCompileInputs.cache
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.dll
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\refint\Aula04Colecoes.dll
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.pdb
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.genruntimeconfig.cache
+D:\2DS\DS-Luiz\A4\Aula04Colecoes\obj\Debug\net10.0\ref\Aula04Colecoes.dll
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\bin\Debug\net10.0\Aula04Colecoes.exe
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\bin\Debug\net10.0\Aula04Colecoes.deps.json
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\bin\Debug\net10.0\Aula04Colecoes.runtimeconfig.json
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\bin\Debug\net10.0\Aula04Colecoes.dll
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\bin\Debug\net10.0\Aula04Colecoes.pdb
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.GeneratedMSBuildEditorConfig.editorconfig
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.AssemblyInfoInputs.cache
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.AssemblyInfo.cs
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.csproj.CoreCompileInputs.cache
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.dll
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\refint\Aula04Colecoes.dll
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.pdb
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.genruntimeconfig.cache
+D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\ref\Aula04Colecoes.dll
